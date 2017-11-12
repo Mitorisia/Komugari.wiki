@@ -41,7 +41,7 @@ npm i
 5. Create a .env file with your TOKEN, and optionally your GOOGLECSE, GOOGLEAPI, YOUTUBEKEY, and OSUKEY keys. Refer to the [.env file example](https://github.com/Mitorisia/Komugari/wiki/.env-File-Example) for more details.
 6. Invite your bot to your server
     1. Locate the invite link 
-        >https://discordapp.com/api/oauth2/authorize?client_id=[YOUR_ID_HERE]&scope=bot&permissions=0
+        >https://discordapp.com/api/oauth2/authorize?client_id=YOUR_ID_HERE&scope=bot&permissions=0
     2. Place your client ID in the right location. Your client ID contains **only** numbers
     3. Open the link and invite your bot!
 
