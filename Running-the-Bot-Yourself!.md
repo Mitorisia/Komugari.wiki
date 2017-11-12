@@ -10,6 +10,7 @@
 - [Requirements](#requirements)
 - [Installing](#installing)
 - [Setup](#setup)
+- [.env File Example](https://github.com/Mitorisia/Komugari/wiki/.env-File-Example)
 - [Running](#running)
 
 ### Requirements
@@ -37,7 +38,7 @@ npm i
 2. Create an app and enter the desired credentials
 3. Make the app into a bot user
 4. Click `Reveal Token` to get your unique bot token. This is equivalent to an username and a password - don't let anyone see your token
-5. Create a .env file with your TOKEN, and optionally your GOOGLECSE, GOOGLEAPI, YOUTUBEKEY, and OSUKEY keys
+5. Create a .env file with your TOKEN, and optionally your GOOGLECSE, GOOGLEAPI, YOUTUBEKEY, and OSUKEY keys. Refer to the [.env file example](https://github.com/Mitorisia/Komugari/wiki/.env-File-Example) for more details.
 6. Invite your bot to your server
     1. Locate the invite link 
         >https://discordapp.com/api/oauth2/authorize?client_id=[YOUR_ID_HERE]&scope=bot&permissions=0
