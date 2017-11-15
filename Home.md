@@ -10,7 +10,8 @@
 
 ### Your Friendly Neighbourhood Submarine Bringing you the Best Lewds™
 
-[![Fuck it Ship it](http://forthebadge.com/images/badges/fuck-it-ship-it.svg)](https://mitorisia.github.io/Komugari/)[![Kinda SFW](http://forthebadge.com/images/badges/kinda-sfw.svg)](https://mitorisia.github.io/Komugari/)[![Makes People Smile](http://forthebadge.com/images/badges/makes-people-smile.svg)](https://mitorisia.github.io/Komugari/) [![Gluten Free](http://forthebadge.com/images/badges/gluten-free.svg)](https://mitorisia.github.io/Komugari/)[![Made with Crayons](http://forthebadge.com/images/badges/made-with-crayons.svg)](https://mitorisia.github.io/Komugari/)
+[![Fuck it Ship it](http://forthebadge.com/images/badges/fuck-it-ship-it.svg)](https://mitorisia.github.io/Komugari/)
+
 ### Intro 
 You can invite the bot to your server [here](https://discordapp.com/api/oauth2/authorize?client_id=365907645795794946&scope=bot&permissions=2083912831)!! 
 
