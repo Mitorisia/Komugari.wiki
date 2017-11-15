@@ -1,1 +1,1 @@
-[![Fuck it Ship it](http://forthebadge.com/images/badges/fuck-it-ship-it.svg)](https://mitorisia.github.io/Komugari/)
+[![Kinda SFW](http://forthebadge.com/images/badges/kinda-sfw.svg)](https://mitorisia.github.io/Komugari/)[![Makes People Smile](http://forthebadge.com/images/badges/makes-people-smile.svg)](https://mitorisia.github.io/Komugari/) [![Gluten Free](http://forthebadge.com/images/badges/gluten-free.svg)](https://mitorisia.github.io/Komugari/)[![Made with Crayons](http://forthebadge.com/images/badges/made-with-crayons.svg)](https://mitorisia.github.io/Komugari/)
