@@ -11,7 +11,7 @@ Komugari was coded in JavaScript with [Discord.js](https://github.com/hydrabolt/
 
 Sole developer : ( Mako : ( as my very first coding experience
 
-- I'm kind of really young don't expect too much from a mentally defective child
+- don't expect too much from a mentally defective child
 
 - hi I really like 2 draw 
 
