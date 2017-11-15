@@ -9,7 +9,7 @@
 
 ### Your Friendly Neighbourhood Submarine Bringing you the Best Lewds™
 
-[![Made with Crayons](http://forthebadge.com/images/badges/made-with-crayons.svg)](https://mitorisia.github.io/Komugari/)
+[![Fuck it Ship it](http://forthebadge.com/images/badges/fuck-it-ship-it.svg)](https://mitorisia.github.io/Komugari/)
 
 ### Intro 
 Invite the bot to your server [here](https://discordapp.com/api/oauth2/authorize?client_id=365907645795794946&scope=bot&permissions=2083912831)!! 
